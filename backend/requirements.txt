@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+opencv-python
+torch
+torchvision
+ultralytics
+psycopg2-binary
+redis
+python-dotenv
+pandas
+numpy
